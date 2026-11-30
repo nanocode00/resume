@@ -3,6 +3,7 @@
 - 작성 시기: 2026-11
 - 상태: 제출완료 (2026-11-30 확인)
 - 지원 직무: AI/ML
+- Notion 원본: https://app.notion.com/p/42825eea3aeb81ef9b39dc7762dd0125
 
 ## 제출 기록
 
