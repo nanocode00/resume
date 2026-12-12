@@ -35,6 +35,7 @@
 | 2026-11 | 안랩 AI/ML | 제출완료 | [2026-11-ahnlab-ai-ml.md](2026-11-ahnlab-ai-ml.md) |
 | 2026-11 | LS ITC AI서비스 기획 및 개발 | 제출완료 | [2026-11-ls-itc-ai-service.md](2026-11-ls-itc-ai-service.md) |
 | 2026-12 | KCC정보통신 보안 엔지니어(신입) | 작성완료 | [2026-12-kcc-information-security-engineer.md](2026-12-kcc-information-security-engineer.md) |
+| 2026-12 | DY IT | 제출완료 | [2026-12-dy-it.md](2026-12-dy-it.md) |
 
 > `제출완료`는 실제 제출을 본인이 확인한 상태입니다. `작성완료`와 `작성중`은 당시 Notion 데이터베이스에 남아 있던 상태값입니다. 이번 아카이브에서는 사용자가 더 이상 수정하지 않기로 한 현재 시점을 기준으로 각 문항의 최신 후보를 보관본으로 취급합니다.
 
