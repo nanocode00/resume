@@ -6,7 +6,8 @@
 
 고령 사용자의 키오스크 주문 부담을 줄이기 위해 만든 3인 팀 음성 주문 서비스입니다. Team Lead / Product & Integration으로 PRD/TRD와 공통 contract, deterministic Order Engine, Senior-first UI, TTS fine-tuning, STT/NLU 추가 튜닝, multi-model runtime과 배포까지 제품 전체 흐름을 연결했습니다.
 
-- 기간: **2026.06 ~ 2026.08**
+- 기간: **2026.08.14 ~ 2026.08.30** (공식 프로젝트 수행기간; 발표 예정일 2026.08.31)
+- 기간 근거(2026-12-16 재확인): [1차 프로젝트 가이드 v5](https://drive.google.com/file/d/1AEIcLmMqAbPtHpn8wAIFJ17ZDwyq9GSS/view) 3페이지에 8/14~8/30, 발표 8/31 명시. [최종 발표자료](https://drive.google.com/file/d/1USHabBqajYt6UxB9qfDnBYS5XkuOF2sX/view) 8페이지의 수행 일정도 8/14 시작으로 일치한다. 팀 저장소 생성일 8/10, 본인 최초 [PR #2](https://github.com/aihuman-7th/proj1-d/pull/2) 8/12는 공식 수행기간 전 준비 기록으로 구분한다. 기존 6~8월 표기는 공식 프로젝트 기간으로 정정한다.
 - 팀 규모: **3인**
 - 역할: **Team Lead / Product & Integration**
 - **원본 팀 구성:** 김재훈(`nanocode00`, 팀장), 윤태현(`surf7978`), 류승민(`padong47`). [README](https://github.com/aihuman-7th/proj1-d/blob/main/README.md) 기준. 기존 기록의 '이규헌·이승훈'은 원본 저장소와 불일치하여 교정

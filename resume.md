@@ -59,7 +59,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.nemo.hummingblock
 
 ### Mallo — Senior-Friendly Voice Ordering Kiosk
 
-**2026.06 ~ 2026.08 · 3인 팀 · Team Lead / Product & Integration**  
+**2026.08.14 ~ 2026.08.30 · 3인 팀 · Team Lead / Product & Integration**  
 **Whisper / Qwen / MeloTTS / QLoRA / FastAPI / Vercel / Cloudflare**
 
 - **상황**: 화면 탐색과 옵션 선택에 익숙하지 않은 사용자가 음성과 화면을 함께 사용해 주문을 끝까지 완료할 수 있는 voice-first kiosk를 개발했습니다.
@@ -105,7 +105,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.nemo.hummingblock
 
 ### webOS Smart Planter
 
-**2024.03 ~ 2024.07 · 5인 팀 · Arduino/I2C firmware 및 webOS HW integration**  
+**2024.03.01 ~ 2024.11.29 (산학협력 2024.03.01~06.30, 이후 경진대회 활동 포함) · 5인 팀 · Arduino/I2C firmware 및 webOS HW integration**  
 Arduino I2C slave firmware와 10-byte 센서 protocol을 구현하고 webOS Peripheral Manager Luna API로 실제 센서값, NeoPixel, pump 제어를 JS Service에 연결했습니다. 개발 중반 Uno R3에서 검증한 뒤 최종형을 Nano로 이식했으며, **2024 임베디드 SW 경진대회 webOS 부문 입선**을 수상했습니다.  
 상세: [experiences/webos-smart-planter.md](experiences/webos-smart-planter.md)
 
