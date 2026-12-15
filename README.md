@@ -8,10 +8,12 @@
 .
 ├── README.md
 ├── resume.md                         # 통합 이력서 원본
+├── skills.md                         # 컴퓨터활용능력 근거 조사(기간·수준 미확정)
 ├── certificates/
 │   └── README.md                     # 수상·수료 정보 및 증빙 확인 원장
 ├── experiences/                      # 경험별 상세 기록
 │   ├── README.md
+│   ├── academic-extracurricular-activities.md # 학내외활동 이력 및 증빙
 │   ├── career-timeline.md
 │   ├── mallo.md
 │   ├── hummingblocks.md
@@ -35,6 +37,8 @@
 
 - `resume.md`는 지원 직무에 맞춰 내용을 덜어내기 전의 **마스터 이력서**로 관리합니다.
 - [수상·수료 증빙 원장](certificates/README.md)은 지원서 입력 정보와 상장·수료증 확인 기록의 기준 문서입니다. 증빙 원본은 공개 저장소에 올리지 않습니다.
+- [학내외활동 이력 원장](experiences/academic-extracurricular-activities.md)은 교육봉사·학습스터디·동아리·비교과 이력과 증빙 상태를 관리합니다.
+- [컴퓨터활용능력](skills.md)은 기술별 활용 근거와 추가 확인 사항을 관리하며 사용기간·활용수준은 확인 후 확정합니다.
 - 프로젝트의 세부 사실, 문제 상황, 선택 이유, 수치와 성과는 `experiences/`에 보존합니다.
 - `experiences/career-timeline.md`에는 이력서에서 빠진 학습과 제작 경험도 연대기 형태로 남깁니다.
 - 오래된 프로젝트를 다시 정리할 때는 `guides/commit-based-experience-reconstruction.md`의 `commit graph → 작업 원장 → 누락 역검증 → canonical 문서 → 포트폴리오 선별` 절차를 따릅니다.
