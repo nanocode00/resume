@@ -4,7 +4,8 @@
 
 ## Profile
 
-- 경북대학교 컴퓨터학부
+- 경북대학교 컴퓨터학부 (학사 졸업)
+- 입학일: 2019.03.04 / 졸업일: 2026.02.20 (본인 경북대학교 통합정보시스템 확인, 졸업일은 학위증과 일치)
 - 전자공학 부전공
 - 관심 분야: Software, Computer Vision, Embedded/IoT, AI, HW/SW Co-design
 - GitHub: https://github.com/nanocode00
