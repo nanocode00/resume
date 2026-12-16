@@ -31,6 +31,14 @@
 
 상세: [experiences/beamworks.md](experiences/beamworks.md)
 
+### 네모감성 — 소프트웨어 개발자(계약직)
+
+**2023.12.01 ~ 2024.01.30 · Android 앱 개발 및 유지보수 · 계약기간 만료**
+
+국민연금 사업장가입 및 고용보험 근로자 이력, 계약직 여부와 계약만료 상실사유 확인. 근무기간은 국민연금 자격유지기간 기준이며 자격상실일은 2024.01.31. 동아리 활동 및 허밍블럭스 전체 프로젝트 기간과 구분한다.
+
+상세: [계약직 경력 및 증빙](experiences/nemogamsung-employment.md)
+
 ## Main Projects
 
 ### HummingBlocks — AI 음악코딩 Android 제품

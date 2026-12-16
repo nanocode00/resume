@@ -45,6 +45,7 @@
 | [고교 ‘찰칵!’ 도난 방지 시스템](highschool-theft-prevention-camera.md) | 교실 도난 문제 → 초음파 문 열림 감지·Raspberry Pi 사진 촬영 모형, Bluetooth 연결 검토 | 문제 발굴, 센서·카메라 결합, 팀 리딩, 시제품 제작 |
 | [고교 Arduino 드론 교재·키트 학습](highschool-arduino-drone.md) | 교재 예제로 MPU6050·YPR·PID·모터 동작 원리 학습 → 후속 Paperware 드론 시도의 기반 | 성장 과정, 실습에서 창작으로 연결, HW/SW 기초 |
 | [Post-EAT·네모감성 — 보조 활동](supporting-club-activities.md) | 2019 Post-EAT 창업 기초·GIF 버디팟 / 2~3학년 무렵 네모감성 Paperware·GIF 2021·HummingBlocks | 성장 과정, 창업/메이커 협업 맥락, 프로젝트 소속·기여 구분 |
+| [네모감성 계약직 근무](nemogamsung-employment.md) | 2023.12.01~2024.01.30, 소프트웨어 개발자, 계약만료, 국민연금·고용보험 교차검증 | 경력 입력 및 증빙(동아리·제품 전체 기간과 구분) |
 | [Career Timeline](career-timeline.md) | 학습/활동 연대기 | 성장 과정, 경험 발굴, 면접 준비 |
 
 ## 작성 원칙
