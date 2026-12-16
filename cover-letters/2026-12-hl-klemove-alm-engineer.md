@@ -3,6 +3,7 @@
 - 작성 시기: 2026-12
 - 상태: 제출완료 (2026-12-16 본인 확인)
 - 지원 직무: R&D ALM 엔지니어
+- Notion 원본: https://app.notion.com/p/43825eea3aeb81cfbefceb7adabe3401?pvs=204
 
 ## 제출 기록
 
